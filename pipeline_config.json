@@ -1,0 +1,55 @@
+{
+  "preprocessing": {
+    "run": false,
+    "input_volume": "data_input/...",
+    "output_mask": "data_output/..."  
+  },
+  "tractography": {
+    "run": true,
+    "sh_method": "MSMT",  
+    "sh_coeff_file": "data_input/...",
+    "dwi_file": "data_input/...",
+    "whole_brain_mask_file": "data_input/...",
+    "WM_mask_file": "data_input/...",
+    "vf_file": "data_input/...",
+    "bvals_file": "data_input/...",
+    "bvecs_file": "data_input...",
+    "output_trk": "data_output/...",
+    "output_directory": "data_output/...",
+    "sh_order": 6,
+    "seed_density": 2,
+    "fa_threshold": 0.7,
+    "roi_radii": 10
+},
+"bundles": {
+  "extract": true,
+  "output_directory": "data_output",
+  "bundles_to_extract": [
+      "TPT_L", "CNVIII_R", "RST_L", "LL_R", "EMC_R", "OR_L", "PPT_R", "CST_R", "CTT_L", "CNIV_L",
+      "DLF_L", "ILF_R", "ICP_R", "V", "MLF_L", "SCP", "CNVII_R", "CNV_L", "CT_L", "IFOF_R",
+      "C_L", "MdLF_R", "STT_R", "CNII_L", "VOF_L", "CC", "AR_L", "CB_R", "UF_R", "MCP",
+      "OPT_R", "AF_R", "ML_L", "FPT_R", "CS_L", "PC", "AST_R", "CNIII_R", "SLF_L", "CCMid",
+      "CB_L", "UF_L", "OPT_L", "AF_L", "ML_R", "CC_ForcepsMajor", "FPT_L", "CS_R", "AST_L", "CNIII_L",
+      "IF0F_R", "SLF_R", "TPT_R", "CNVIII_L", "RST_R", "F_L_R", "LL_L", "CC_ForcepsMinor", "EMC_L",
+      "PPT_L", "OR_R", "CST_L", "CTT_R", "CNIV_R", "DLF_R", "ILF_L", "ICP_L", "MLF_R", "CNVII_L",
+      "CT_R", "CNV_R", "IFOF_L", "C_R", "MdLF_L", "STT_L", "AC", "CNII_R", "VOF_R", "AR_R"
+  ]
+},
+
+"buan_scores": {
+  "run": true,
+  "input_dir_model1": "data_output/bundles_model1",
+  "input_dir_model2": "data_output/bundles_model2",
+  "output_dir": "data_output",
+  "output_file": "buan_scores_comparison.txt",
+  "threshold": 5,
+  "clust_thr": [0],
+  "file_suffixes": ["_org_1.trk", "_org_2.trk", "_org_3.trk", "_org_refine.trk"]
+}
+}
+
+
+
+
+
+

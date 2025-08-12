@@ -1,0 +1,15 @@
+This file is just a reference for the bundles available for RecoBundles
+
+
+{
+  "bundles_to_extract": [
+    "TPT_L", "CNVIII_R", "RST_L", "LL_R", "EMC_R", "OR_L", "PPT_R", "CST_R", "CTT_L", "CNIV_L",
+    "DLF_L", "ILF_R", "ICP_R", "V", "MLF_L", "SCP", "CNVII_R", "CNV_L", "CT_L", "IFOF_R",
+    "C_L", "MdLF_R", "STT_R", "CNII_L", "VOF_L", "CC", "AR_L", "CB_R", "UF_R", "MCP",
+    "OPT_R", "AF_R", "ML_L", "FPT_R", "CS_L", "PC", "AST_R", "CNIII_R", "SLF_L", "CCMid",
+    "CB_L", "UF_L", "OPT_L", "AF_L", "ML_R", "CC_ForcepsMajor", "FPT_L", "CS_R", "AST_L", "CNIII_L",
+    "IF0F_R", "SLF_R", "TPT_R", "CNVIII_L", "RST_R", "F_L_R", "LL_L", "CC_ForcepsMinor", "EMC_L",
+    "PPT_L", "OR_R", "CST_L", "CTT_R", "CNIV_R", "DLF_R", "ILF_L", "ICP_L", "MLF_R", "CNVII_L",
+    "CT_R", "CNV_R", "IFOF_L", "C_R", "MdLF_L", "STT_L", "AC", "CNII_R", "VOF_R", "AR_R"
+  ]
+}
