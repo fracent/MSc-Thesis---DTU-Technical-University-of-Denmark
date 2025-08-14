@@ -11,9 +11,9 @@ The goal of this project is to build a modular, high-performance pipeline for di
 The pipeline is designed to:
 - Process multi-shell diffusion MRI data
 - Estimate fiber orientation distributions (FODs) using:
-  - **SH coefficients from microstructural diffusivities** (Pizzolato et al., 2023)
-  - **Multi-Shell Multi-Tissue Constrained Spherical Deconvolution (MSMT-CSD)**
-  - **Single-Shell Single-Tissue CSD (SSST-CSD)** as a baseline
+  - **SH coefficients 
+  - **Multi-Shell Multi-Tissue Constrained Spherical Deconvolution (MSMT-CSD) SH coefficients generation**
+  - **Single-Shell Single-Tissue CSD (SSST-CSD) SH coefficients generation** 
 - Perform probabilistic tractography using DIPY's **Parallel Transport Tractography (PTT)**
 - Extract white matter bundles using **RecoBundles** and/or **Automated Fiber Quantification (AFQ)**
 - Compute **BUAN shape similarity scores** for model comparison
